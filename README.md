@@ -1,0 +1,1 @@
+Just add a markdown file in `_posts` directory for new post
